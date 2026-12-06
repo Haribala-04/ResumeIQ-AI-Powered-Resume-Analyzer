@@ -272,3 +272,6 @@ Create `LlmSuggestionProvider implements SuggestionProvider` that calls an LLM A
 - Weighting skills by importance (e.g. "required" vs "nice to have")
 - OCR for scanned PDFs, and DOCX support
 - Docker Compose for one-command startup
+
+## Author
+Hari Bala – [GitHub](https://github.com/Haribala-04)
