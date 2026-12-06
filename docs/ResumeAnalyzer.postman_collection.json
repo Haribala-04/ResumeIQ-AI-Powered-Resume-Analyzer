@@ -1,0 +1,41 @@
+{
+  "info": {
+    "name": "AI Resume Analyzer API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "analysisId", "value": "1" }
+  ],
+  "item": [
+    {
+      "name": "1. Analyze resume",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/resume/analyze",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "file", "type": "file", "src": "", "description": "Select docs/samples/sample_resume.pdf" },
+            { "key": "jobDescription", "type": "text", "value": "Java developer with Spring Boot, REST API, MySQL, React, Docker and AWS." }
+          ]
+        }
+      }
+    },
+    { "name": "2. Get history", "request": { "method": "GET", "url": "{{baseUrl}}/api/resume/history" } },
+    { "name": "3. Get analysis by id", "request": { "method": "GET", "url": "{{baseUrl}}/api/resume/history/{{analysisId}}" } },
+    { "name": "4. Delete analysis", "request": { "method": "DELETE", "url": "{{baseUrl}}/api/resume/history/{{analysisId}}" } },
+    {
+      "name": "Error: empty job description (400)",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/resume/analyze",
+        "body": { "mode": "formdata", "formdata": [
+          { "key": "file", "type": "file", "src": "" },
+          { "key": "jobDescription", "type": "text", "value": "   " }
+        ] }
+      }
+    },
+    { "name": "Error: not found (404)", "request": { "method": "GET", "url": "{{baseUrl}}/api/resume/history/99999" } }
+  ]
+}

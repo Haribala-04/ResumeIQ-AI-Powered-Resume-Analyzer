@@ -1,0 +1,26 @@
+# ---------- Java / Maven ----------
+resume-analyzer/target/
+*.class
+*.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# ---------- Node / React ----------
+resume-analyzer-frontend/node_modules/
+resume-analyzer-frontend/dist/
+
+# ---------- Secrets / environment ----------
+.env
+.env.*
+!.env.example
+*.local
+
+# ---------- IDEs ----------
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# ---------- OS / logs ----------
+.DS_Store
+Thumbs.db
+*.log

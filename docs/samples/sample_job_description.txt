@@ -1,0 +1,10 @@
+Junior Java Full-Stack Developer
+
+We are looking for a motivated Java developer to join our team.
+Requirements:
+- Strong knowledge of Java and OOP
+- Experience with Spring Boot and building REST APIs
+- Frontend skills: React, JavaScript, HTML, CSS
+- Database: MySQL / SQL
+- Familiar with Git, Docker and basic AWS
+- Understanding of Data Structures and Algorithms
